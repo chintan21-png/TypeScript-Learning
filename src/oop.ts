@@ -63,3 +63,25 @@ class EkChai {
 }
 
 console.log(EkChai.shopName);
+
+abstract class Drink {
+    abstract make(): void
+}
+
+class MyChai extends Drink {
+    make(){
+        console.log("xyz");
+    }
+}
+
+// class Heater{
+//     heat() {}
+// }
+
+// class ChaiMaker{
+//     constructor(private heater: Heater) {
+//         make() {
+//             this.heater.heat
+//         }
+//     }
+// }
