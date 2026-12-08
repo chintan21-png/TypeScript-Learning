@@ -5,6 +5,7 @@ import { Counter } from "./components/Counter";
 import type { Chai } from "./types";
 
 import ChaiList from "./components/ChaiList";
+import OrderForm from "./components/OrderForm";
 
 const menu: Chai[] = [
   {id: 1, name: "masala", price:25},
@@ -33,6 +34,14 @@ function App() {
 
       <div>
         <ChaiList items={menu} />
+      </div>
+
+      <div>
+        <OrderForm 
+          onSubmit={(order) => {
+            console.log("Order Place", order.name, order.cups);
+          }}
+        />
       </div>
     </>
   )
